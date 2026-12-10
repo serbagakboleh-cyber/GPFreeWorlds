@@ -1,0 +1,6 @@
+name: GPFreeWorlds
+main: net.everland.gpfreeworlds.GPFreeWorlds
+version: 1.0.0
+api-version: '1.20'
+depend: [GriefPrevention]
+description: Claim GriefPrevention gratis (blok dikembalikan) di world tertentu.
