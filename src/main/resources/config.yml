@@ -1,0 +1,8 @@
+worlds:
+  - buildered
+  - buildered_nether
+  - buildered_end
+
+modification-tool: GOLDEN_SHOVEL
+
+buffer-blocks: 1000000
